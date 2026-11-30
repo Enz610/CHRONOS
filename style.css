@@ -17,7 +17,7 @@ main {
 
 header { 
     display: flex;
-    gap: 1000px;
+    gap: 500px;
     padding: 20px;
     text-align: center;
     border-bottom: 1px solid #D4AF37;
